@@ -1,0 +1,12 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/stylesheets/style.css')
+  body
+    h1 Hello there
+    form(action='/form/validate_name', method='post')
+        label(for="team_name") Enter Name:* 
+        input(type="text", id='team_name', name='team_name', placeholder="Enter Name")
+        br
+        input(type="submit", value="OK")

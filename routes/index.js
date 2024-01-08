@@ -19,4 +19,9 @@ router.get('/check-time', (req, res) => {
   res.send(responseText)
 })
 
+router.get('/user/:id', (req, res, next) => {
+  res.render('requesttype', { method: req.method});
+  // res.send('Request Type:' + req.method)
+})
+
 module.exports = router;
