@@ -1,0 +1,18 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/stylesheets/style.css')
+  body
+    a(href="/") Home 
+    br
+    h1 Hello there
+    form(action='/upload/file', method='post', enctype='multipart/form-data')
+        label(for="team_name") Enter Name:* 
+        input(type="text", name='team_name', placeholder="Enter Name")
+        br
+        br
+        label(for="upload_file") Upload File: 
+        input(type="file", name="upload_file") 
+        br
+        input(type="submit", value="OK")
