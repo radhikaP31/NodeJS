@@ -23,5 +23,8 @@ router.get('/user/:id', (req, res, next) => {
   res.render('requesttype', { method: req.method});
   // res.send('Request Type:' + req.method)
 })
+router.get('/error', (req, res, next) => {
+  throw new Error('BROKEN')
+})
 
 module.exports = router;

@@ -1,0 +1,22 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/stylesheets/style.css')
+  body
+    a(href="/") Home 
+    br
+    h1 Add User
+    form(action='/users/add', method='post')
+        label(for="name") Enter Name:* 
+        input(type="text", name='name', placeholder="Enter Name")
+        br
+        label(for="gender") Gender:* 
+        select(name="gender") 
+            option(value="Male") Male
+            option(value="Female") Female
+        br
+        label(for="dob") DOB:* 
+        input(type="date", name='dob')
+        br
+        input(type="submit", value="Add")
